@@ -1,0 +1,19 @@
+# Dataset & model checkpoints
+sleep_edf_20/
+sleep_data/
+checkpoints/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
